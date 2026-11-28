@@ -1,0 +1,12 @@
+name: Feature request
+description: An idea that would make Stitchy better for your stitching
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: The problem it solves for your stitching, and how you picture it working.
+    validations:
+      required: true

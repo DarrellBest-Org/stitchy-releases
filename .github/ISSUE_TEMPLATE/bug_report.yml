@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in Stitchy doesn't work as it should
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public, so leave out photos and patterns you want to keep private."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What went wrong, and any message you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a pattern
+        2. ...
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: input
+    id: version
+    attributes:
+      label: Stitchy version
+      description: Stitchy > About Stitchy shows it.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: macOS version
+      placeholder: "14.5"
+    validations:
+      required: true
