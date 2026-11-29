@@ -4,7 +4,7 @@ Installers and update feeds for **Stitchy**, a native macOS app for creating cro
 
 ## Download
 
-Stitchy 0.1.0 is available. It needs macOS 14 or later.
+[Get the latest release](https://github.com/DarrellBest-Org/stitchy-releases/releases/latest). Stitchy needs macOS 14 or later.
 
 - [Download the latest DMG](https://github.com/DarrellBest-Org/stitchy-releases/releases/latest) (pick `Stitchy-<version>.dmg` under Assets)
 - [All releases and release notes](https://github.com/DarrellBest-Org/stitchy-releases/releases)
@@ -23,4 +23,6 @@ Stitchy updates itself. It checks for new versions automatically and offers to i
 
 ## Report a bug or request a feature
 
-[Open an issue](https://github.com/DarrellBest-Org/stitchy-releases/issues/new/choose) in this repository. Issues are public, so leave out photos and patterns you want to keep private.
+In Stitchy, choose **Help > Report a Bug…** or **Help > Request a Feature…**. Fill in the short form and choose **Continue on GitHub**. Stitchy opens a filled-in GitHub issue in your browser, including your Stitchy and macOS versions unless you turn that off. You check it and submit it there, which needs a GitHub account and sign-in.
+
+You can also [open an issue](https://github.com/DarrellBest-Org/stitchy-releases/issues/new/choose) here directly. Issues are public, so leave out photos and patterns you want to keep private.
