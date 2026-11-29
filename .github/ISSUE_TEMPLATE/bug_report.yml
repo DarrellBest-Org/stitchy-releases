@@ -5,7 +5,7 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Issues are public, so leave out photos and patterns you want to keep private."
+      value: "Tip: in Stitchy, **Help > Report a Bug** fills this in for you, including your version. Issues are public, so leave out photos and patterns you want to keep private."
   - type: textarea
     id: what
     attributes:
@@ -28,7 +28,7 @@ body:
     id: version
     attributes:
       label: Stitchy version
-      description: Stitchy > About Stitchy shows it.
+      description: Stitchy > About Stitchy shows it, or use Help > Report a Bug in the app.
       placeholder: "0.1.0"
     validations:
       required: true

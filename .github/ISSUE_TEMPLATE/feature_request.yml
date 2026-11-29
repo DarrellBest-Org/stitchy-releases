@@ -3,6 +3,9 @@ description: An idea that would make Stitchy better for your stitching
 title: "[Feature] "
 labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: "Tip: in Stitchy, **Help > Request a Feature** opens this for you."
   - type: textarea
     id: idea
     attributes:
