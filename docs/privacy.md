@@ -4,7 +4,7 @@ title: Stitchy Studio privacy policy
 
 # Stitchy Studio privacy policy
 
-Effective December 14, 2026.
+Effective December 31, 2026.
 
 Stitchy Studio (the Stitchy app for Mac, iPhone and iPad) does not collect, store or share any personal data. There are no accounts, no analytics, no advertising and no tracking.
 
@@ -16,7 +16,11 @@ Stitchy Studio (the Stitchy app for Mac, iPhone and iPad) does not collect, stor
 
 ## Purchases
 
-The free trial and the one-time unlock are handled by the App Store. Stitchy only learns whether the unlock or trial is active on your Apple Account; it never sees your name, email address or payment details.
+In the App Store version, the free 30-day trial starts by itself and is not a purchase. Your device works out when the trial ends. It counts 30 days from the date your Apple Account first downloaded the app, which Stitchy reads from the App Store, or the date you first used the app on that device, which Stitchy saves there, whichever is earlier. Neither date is sent to the developer.
+
+The one-time unlock is sold by the App Store. Stitchy checks with the App Store whether your Apple Account owns it; it never sees your name, email address or payment details.
+
+The Mac app downloaded directly from GitHub has no trial and nothing to buy.
 
 ## Bug reports
 
