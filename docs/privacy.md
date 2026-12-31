@@ -16,7 +16,7 @@ Stitchy Studio (the Stitchy app for Mac, iPhone and iPad) does not collect, stor
 
 ## Purchases
 
-In the App Store version, the free 30-day trial starts by itself and is not a purchase. Stitchy works out when it ends on your device, using the date your Apple Account first downloaded the app, which it reads from the App Store, and the date you first used the app on that device, which it saves there. Neither date is sent to the developer.
+In the App Store version, the free 30-day trial starts by itself and is not a purchase. Your device works out when the trial ends. It counts 30 days from the date your Apple Account first downloaded the app, which Stitchy reads from the App Store, or the date you first used the app on that device, which Stitchy saves there, whichever is earlier. Neither date is sent to the developer.
 
 The one-time unlock is sold by the App Store. Stitchy checks with the App Store whether your Apple Account owns it; it never sees your name, email address or payment details.
 
