@@ -14,7 +14,7 @@ Stitchy Studio turns photos into cross-stitch patterns with DMC and Anchor threa
 ## Common questions
 
 **What is free, and what does the unlock include?**
-Making patterns from photos, every design setting, viewing the chart and key, saving and iCloud sync are always free. A free 7-day trial includes everything. After that, a one-time purchase unlocks printing and export, stitch tracking and the floss inventory, on all your devices signed in to the same Apple Account. There is no subscription.
+Making patterns from photos, every design setting, viewing the chart and key, saving and iCloud sync are always free. A free 30-day trial of everything starts by itself. After that, a one-time purchase unlocks printing and export, stitch tracking and the floss inventory, on all your devices signed in to the same Apple Account. There is no subscription.
 
 **I bought the unlock but it's locked on another device.**
 Make sure the device is signed in to the same Apple Account, then open the unlock screen and choose **Restore Purchases**.
